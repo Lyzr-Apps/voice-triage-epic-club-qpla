@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Customer / Manager Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "voice_triage_agent",
+      "type": "Agent",
+      "label": "Voice Triage & Resolution Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "ticket_creation_agent",
+      "type": "Agent",
+      "label": "Ticket Creation Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "call_analytics_agent",
+      "type": "Agent",
+      "label": "Call Analytics Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "voice_triage_agent"
+    },
+    {
+      "source": "voice_triage_agent",
+      "target": "ticket_creation_agent"
+    },
+    {
+      "source": "ticket_creation_agent",
+      "target": "call_analytics_agent"
+    }
+  ]
+}

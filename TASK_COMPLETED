@@ -1,0 +1,23 @@
+VoiceDesk AI Voice Support Agent UI - Build Complete
+
+Files modified:
+- app/globals.css - Updated CSS variables for Slate Light theme
+- app/page.tsx - Complete VoiceDesk application
+
+Features implemented:
+1. Live Calls - Voice agent with WebSocket, waveform, transcript, mute/end controls
+2. Call History - Searchable/filterable table with status/category/severity badges
+3. Call Detail Dialog - Full transcript, metadata, ticket creation for escalated calls
+4. Analytics Dashboard - Chat interface for Call Analytics Agent with metrics cards
+5. Knowledge Base - Document upload/delete/crawl for both Support KB and Call History KB
+6. Sample Data Toggle - 6 demo call records with realistic transcripts
+7. Agent Status Display - Shows all 3 agents with active indicators
+
+Agents:
+- Voice Triage & Resolution Agent (voice, WebSocket)
+- Ticket Creation Agent (JSON, callAIAgent)
+- Call Analytics Agent (JSON, callAIAgent)
+
+RAG Knowledge Bases:
+- Support KB: 699fe9a2f572c99c0ffb75b6
+- Call History KB: 699fe9a200c2d274880efcad

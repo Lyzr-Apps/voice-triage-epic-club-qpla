@@ -1,0 +1,31 @@
+{
+  "agent_name": "Voice Triage & Resolution Agent",
+  "agent_id": "699fe9ccc9a21920fe894894",
+  "description": "Handles inbound customer calls via voice. Greets caller, identifies issue through guided questions, searches knowledge base for solutions, walks customer through troubleshooting, and determines if issue is resolved or needs escalation. Saves transcript with triage outcome.",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "auto_generated": true,
+  "voice_config": {
+    "initiator": "human",
+    "message": "",
+    "language": "English",
+    "voice": "sage"
+  },
+  "response_schema": {
+    "transcript": "string",
+    "issue_category": "string",
+    "severity": "string",
+    "steps_attempted": "string",
+    "resolution_status": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "transcript": "Full call transcript",
+    "issue_category": "Category: billing, technical, account, or product",
+    "severity": "Issue severity: low, medium, high, critical",
+    "steps_attempted": "Troubleshooting steps attempted during the call",
+    "resolution_status": "Resolved or Needs Escalation",
+    "summary": "Brief summary of the call and outcome"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "agent_name": "Call Analytics Agent",
+  "agent_id": "699fe9cd60c6ee660b2b0c76",
+  "description": "Answers manager queries about call history, resolution rates, common issue patterns, and agent performance using conversational text interface. Analyzes stored call transcripts and ticket data.",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "key_metrics": "string",
+    "trends": "string",
+    "recommendations": "string",
+    "data_period": "string"
+  },
+  "example_response": {
+    "answer": "Main analytical response to the query",
+    "key_metrics": "Key metrics and numbers relevant to the query",
+    "trends": "Identified trends or patterns",
+    "recommendations": "Actionable recommendations based on the analysis",
+    "data_period": "Time period the analysis covers"
+  }
+}

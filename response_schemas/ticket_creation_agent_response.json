@@ -1,0 +1,29 @@
+{
+  "agent_name": "Ticket Creation Agent",
+  "agent_id": "699fe9df6a8736cf5c88285f",
+  "description": "Reads the saved call transcript and triage outcome, extracts structured details (issue category, severity, customer info, steps attempted), and creates a detailed support ticket in HubSpot for human follow-up.",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "auto_generated": true,
+  "response_schema": {
+    "ticket_subject": "string",
+    "ticket_priority": "string",
+    "ticket_category": "string",
+    "ticket_description": "string",
+    "customer_info": "string",
+    "steps_attempted": "string",
+    "recommended_actions": "string",
+    "status": "string"
+  },
+  "example_response": {
+    "ticket_subject": "Generated ticket subject line",
+    "ticket_priority": "Ticket priority: low, medium, high, urgent",
+    "ticket_category": "Issue category",
+    "ticket_description": "Detailed ticket description",
+    "customer_info": "Customer information extracted from transcript",
+    "steps_attempted": "Steps already attempted during the call",
+    "recommended_actions": "Recommended next steps for human agent",
+    "status": "Ticket creation status"
+  }
+}

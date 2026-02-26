@@ -1,0 +1,80 @@
+{
+  "agents": [
+    {
+      "agent_id": "699fe9ccc9a21920fe894894",
+      "name": "Voice Triage & Resolution Agent",
+      "agent_type": "voice",
+      "has_voice_config": true,
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "sage"
+      },
+      "has_knowledge_base": true,
+      "rag_id": "699fe9a2f572c99c0ffb75b6",
+      "rag_name": "voicedesksupportkb35u9",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "tool_configs": [],
+      "has_module_outputs": false
+    },
+    {
+      "agent_id": "699fe9df6a8736cf5c88285f",
+      "name": "Ticket Creation Agent",
+      "agent_type": "json",
+      "has_voice_config": false,
+      "has_knowledge_base": false,
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tool_configs": [
+        {
+          "tool_name": "hubspot",
+          "tool_source": "composio",
+          "action_names": ["HUBSPOT_CREATE_TICKET"],
+          "persist_auth": true,
+          "server_id": "",
+          "provider_uuid": "6980d819100ddff45dec4e8c"
+        }
+      ],
+      "has_module_outputs": false
+    },
+    {
+      "agent_id": "699fe9cd60c6ee660b2b0c76",
+      "name": "Call Analytics Agent",
+      "agent_type": "json",
+      "has_voice_config": false,
+      "has_knowledge_base": true,
+      "rag_id": "699fe9a200c2d274880efcad",
+      "rag_name": "voicedeskcallhistorykb3j5j",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tool_configs": [],
+      "has_module_outputs": false
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "699fe9a2f572c99c0ffb75b6",
+      "rag_name": "voicedesksupportkb35u9",
+      "display_name": "voicedesk_support_kb",
+      "description": "FAQ docs, product manuals, and company policies for customer support triage and troubleshooting",
+      "linked_agent_id": "699fe9ccc9a21920fe894894",
+      "linked_agent_name": "Voice Triage & Resolution Agent"
+    },
+    {
+      "rag_id": "699fe9a200c2d274880efcad",
+      "rag_name": "voicedeskcallhistorykb3j5j",
+      "display_name": "voicedesk_call_history_kb",
+      "description": "Call transcripts and ticket history for analytics and performance monitoring",
+      "linked_agent_id": "699fe9cd60c6ee660b2b0c76",
+      "linked_agent_name": "Call Analytics Agent"
+    }
+  ]
+}
